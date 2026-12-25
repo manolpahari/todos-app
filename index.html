@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TaskFlow — a local-first task and productivity app." />
+    <title>TaskFlow</title>
+    <script>
+      try {
+        const t = JSON.parse(localStorage.getItem('taskflow:theme') || '"system"');
+        const dark = t === 'dark' || (t === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.classList.add('dark');
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="/todos-app/assets/index-BIekRza6.js"></script>
+    <link rel="stylesheet" crossorigin href="/todos-app/assets/index-CXowyCr5.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
